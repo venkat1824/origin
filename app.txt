@@ -2,5 +2,9 @@ hello devopps
 third change
 4th change
 5th change
+<<<<<<< HEAD
 6th changin in feature2 branch
 7th change in branch2
+=======
+8th change by nishu
+>>>>>>> feature3
